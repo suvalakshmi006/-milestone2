@@ -1,0 +1,49 @@
+# E-Commerce Storefront
+
+## About Project
+A responsive e-commerce frontend developed using React. Users can browse products, search, filter categories, view product details and manage their shopping cart.
+
+## Features
+- Product listing using Fake Store API
+- Product details page
+- Search products
+- Category filtering
+- Add to cart
+- Increase and decrease quantity
+- Remove products from cart
+- Cart total calculation
+- React Router navigation
+- Responsive design
+- LocalStorage cart persistence
+
+## Technologies Used
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Router
+- Fake Store API
+
+## API
+https://fakestoreapi.com
+
+## Installation
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
+npm install
+npm run dev
+```
+
+## Pages
+- Home / Products
+- Product Details
+- Shopping Cart
+- 404 Not Found
+
+## AI Usage
+AI was used for learning, debugging and understanding code.
+
+## Author
+Your Name
